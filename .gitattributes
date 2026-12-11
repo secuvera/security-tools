@@ -1,0 +1,5 @@
+# Keep the files byte-identical: no line-ending conversion.
+# A changed line ending breaks the Authenticode signature of the PowerShell script and the SHA256 checksums.
+*.ps1       -text
+*.py        -text
+SHA256SUMS  -text

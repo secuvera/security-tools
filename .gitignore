@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+AhoIIS-Local-*
+*.html
+!docs/*.html
